@@ -1,3 +1,3 @@
-function sayHello() {
-  console.log("Hello World!");
+function personalizedGreeting(name) {
+  console.log(`Hello, ${name}! Welcome to Git.`);
 }
